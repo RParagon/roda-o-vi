@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado": "2026-11-30",
+  "atualizado": "2026-12-01",
   "fonte": "https://portwatch-vi.xyz/",
   "rigs": [
     {
@@ -46,7 +46,7 @@
       "hardware": "RTX 4070",
       "fps": "~3",
       "ate_onde": "Jogável",
-      "selo": null
+      "selo": "removido"
     },
     {
       "projeto": "Kelvaroq",
@@ -64,7 +64,7 @@
       "hardware": "RTX 5060 Ti",
       "fps": "~4",
       "ate_onde": "Jogável",
-      "selo": null
+      "selo": "removido"
     },
     {
       "projeto": "DexNom",
@@ -73,7 +73,7 @@
       "hardware": "RX 7900 XTX",
       "fps": "~3",
       "ate_onde": "Jogável",
-      "selo": null
+      "selo": "removido"
     },
     {
       "projeto": "ZETTROX",
@@ -91,7 +91,7 @@
       "hardware": "RX 6700 XT",
       "fps": "~1",
       "ate_onde": "Jogável",
-      "selo": null
+      "selo": "removido"
     }
   ]
 }
