@@ -1,6 +1,6 @@
 {
   "versao": 1,
-  "atualizado": "2026-12-16",
+  "atualizado": "2026-12-17",
   "fonte": "https://portwatch-vi.xyz/",
   "rigs": [
     {
@@ -55,7 +55,7 @@
       "hardware": "RTX 4090",
       "fps": "~10",
       "ate_onde": "Jogável",
-      "selo": "removido"
+      "selo": null
     },
     {
       "projeto": "Uilian",
